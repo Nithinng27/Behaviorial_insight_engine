@@ -1,0 +1,1910 @@
+[
+  {
+    "user_id": "U1",
+    "insights": [
+      {
+        "metric": "steps",
+        "result": {
+          "insight": "Physical activity (steps) is decreasing over time.",
+          "confidence": 0.65,
+          "evidence": "Trend detected: decreasing with strength 0.507. 10 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "sleep_hours",
+        "result": {
+          "insight": "Sleep duration remains stable.",
+          "confidence": 0.6,
+          "evidence": "Trend detected: stable with strength 0.001",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "screen_time_hours",
+        "result": {
+          "insight": "Screen usage remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.007. 14 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "deep_work_hours",
+        "result": {
+          "insight": "Focused work remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.005. 12 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "exercise_minutes",
+        "result": {
+          "insight": "Exercise activity is decreasing over time.",
+          "confidence": 0.65,
+          "evidence": "Trend detected: decreasing with strength 0.504. 21 anomaly point(s) detected.",
+          "abstain": false
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "metric": "steps",
+        "events": [
+          {
+            "index": 5,
+            "value": 11922.0,
+            "type": "spike",
+            "change_ratio": 1.0923130923130924
+          },
+          {
+            "index": 6,
+            "value": 4134.0,
+            "type": "spike",
+            "change_ratio": 0.6532460996477101
+          },
+          {
+            "index": 7,
+            "value": 10001.0,
+            "type": "spike",
+            "change_ratio": 1.4192065795839381
+          },
+          {
+            "index": 10,
+            "value": 11394.0,
+            "type": "spike",
+            "change_ratio": 0.8620689655172413
+          },
+          {
+            "index": 12,
+            "value": 11620.0,
+            "type": "spike",
+            "change_ratio": 0.9601889338731444
+          },
+          {
+            "index": 13,
+            "value": 4979.0,
+            "type": "spike",
+            "change_ratio": 0.5715146299483649
+          },
+          {
+            "index": 19,
+            "value": 11693.0,
+            "type": "spike",
+            "change_ratio": 0.7185479129923574
+          },
+          {
+            "index": 22,
+            "value": 4020.0,
+            "type": "spike",
+            "change_ratio": 0.5952884324977348
+          },
+          {
+            "index": 25,
+            "value": 11684.0,
+            "type": "spike",
+            "change_ratio": 1.366140137707574
+          },
+          {
+            "index": 27,
+            "value": 10434.0,
+            "type": "spike",
+            "change_ratio": 0.7152720697024495
+          }
+        ]
+      },
+      {
+        "metric": "screen_time_hours",
+        "events": [
+          {
+            "index": 4,
+            "value": 2.7,
+            "type": "spike",
+            "change_ratio": 0.6493506493506493
+          },
+          {
+            "index": 5,
+            "value": 6.9,
+            "type": "spike",
+            "change_ratio": 1.5555555555555556
+          },
+          {
+            "index": 7,
+            "value": 2.8,
+            "type": "spike",
+            "change_ratio": 0.6853932584269663
+          },
+          {
+            "index": 9,
+            "value": 4.8,
+            "type": "spike",
+            "change_ratio": 0.7777777777777776
+          },
+          {
+            "index": 12,
+            "value": 7.6,
+            "type": "spike",
+            "change_ratio": 0.853658536585366
+          },
+          {
+            "index": 14,
+            "value": 2.5,
+            "type": "spike",
+            "change_ratio": 0.7159090909090909
+          },
+          {
+            "index": 15,
+            "value": 8.4,
+            "type": "spike",
+            "change_ratio": 2.3600000000000003
+          },
+          {
+            "index": 21,
+            "value": 8.7,
+            "type": "spike",
+            "change_ratio": 0.8913043478260869
+          },
+          {
+            "index": 22,
+            "value": 2.2,
+            "type": "spike",
+            "change_ratio": 0.7471264367816092
+          },
+          {
+            "index": 23,
+            "value": 8.6,
+            "type": "spike",
+            "change_ratio": 2.9090909090909087
+          },
+          {
+            "index": 24,
+            "value": 3.8,
+            "type": "spike",
+            "change_ratio": 0.5581395348837209
+          },
+          {
+            "index": 25,
+            "value": 7.5,
+            "type": "spike",
+            "change_ratio": 0.9736842105263159
+          },
+          {
+            "index": 28,
+            "value": 2.1,
+            "type": "spike",
+            "change_ratio": 0.588235294117647
+          },
+          {
+            "index": 29,
+            "value": 6.2,
+            "type": "spike",
+            "change_ratio": 1.952380952380952
+          }
+        ]
+      },
+      {
+        "metric": "deep_work_hours",
+        "events": [
+          {
+            "index": 2,
+            "value": 5.6,
+            "type": "spike",
+            "change_ratio": 1.9473684210526316
+          },
+          {
+            "index": 6,
+            "value": 1.6,
+            "type": "spike",
+            "change_ratio": 0.7090909090909091
+          },
+          {
+            "index": 7,
+            "value": 4.5,
+            "type": "spike",
+            "change_ratio": 1.8124999999999998
+          },
+          {
+            "index": 13,
+            "value": 0.6,
+            "type": "spike",
+            "change_ratio": 0.890909090909091
+          },
+          {
+            "index": 14,
+            "value": 4.3,
+            "type": "spike",
+            "change_ratio": 6.166666666666666
+          },
+          {
+            "index": 19,
+            "value": 1.0,
+            "type": "spike",
+            "change_ratio": 0.8113207547169812
+          },
+          {
+            "index": 20,
+            "value": 4.5,
+            "type": "spike",
+            "change_ratio": 3.5
+          },
+          {
+            "index": 22,
+            "value": 1.7,
+            "type": "spike",
+            "change_ratio": 0.6304347826086956
+          },
+          {
+            "index": 23,
+            "value": 6.0,
+            "type": "spike",
+            "change_ratio": 2.5294117647058822
+          },
+          {
+            "index": 25,
+            "value": 0.7,
+            "type": "spike",
+            "change_ratio": 0.7878787878787878
+          },
+          {
+            "index": 26,
+            "value": 4.7,
+            "type": "spike",
+            "change_ratio": 5.714285714285714
+          },
+          {
+            "index": 29,
+            "value": 5.2,
+            "type": "spike",
+            "change_ratio": 1.888888888888889
+          }
+        ]
+      },
+      {
+        "metric": "exercise_minutes",
+        "events": [
+          {
+            "index": 1,
+            "value": 63.0,
+            "type": "spike",
+            "change_ratio": 1.8636363636363635
+          },
+          {
+            "index": 3,
+            "value": 10.0,
+            "type": "spike",
+            "change_ratio": 0.8795180722891566
+          },
+          {
+            "index": 4,
+            "value": 21.0,
+            "type": "spike",
+            "change_ratio": 1.1
+          },
+          {
+            "index": 5,
+            "value": 87.0,
+            "type": "spike",
+            "change_ratio": 3.142857142857143
+          },
+          {
+            "index": 6,
+            "value": 36.0,
+            "type": "spike",
+            "change_ratio": 0.5862068965517241
+          },
+          {
+            "index": 7,
+            "value": 7.0,
+            "type": "spike",
+            "change_ratio": 0.8055555555555556
+          },
+          {
+            "index": 9,
+            "value": 42.0,
+            "type": "spike",
+            "change_ratio": 6.0
+          },
+          {
+            "index": 10,
+            "value": 66.0,
+            "type": "spike",
+            "change_ratio": 0.5714285714285714
+          },
+          {
+            "index": 11,
+            "value": 2.0,
+            "type": "spike",
+            "change_ratio": 0.9696969696969697
+          },
+          {
+            "index": 12,
+            "value": 16.0,
+            "type": "spike",
+            "change_ratio": 7.0
+          },
+          {
+            "index": 13,
+            "value": 75.0,
+            "type": "spike",
+            "change_ratio": 3.6875
+          },
+          {
+            "index": 14,
+            "value": 9.0,
+            "type": "spike",
+            "change_ratio": 0.88
+          },
+          {
+            "index": 15,
+            "value": 52.0,
+            "type": "spike",
+            "change_ratio": 4.777777777777778
+          },
+          {
+            "index": 19,
+            "value": 15.0,
+            "type": "spike",
+            "change_ratio": 0.7727272727272727
+          },
+          {
+            "index": 20,
+            "value": 72.0,
+            "type": "spike",
+            "change_ratio": 3.8
+          },
+          {
+            "index": 22,
+            "value": 16.0,
+            "type": "spike",
+            "change_ratio": 0.627906976744186
+          },
+          {
+            "index": 23,
+            "value": 53.0,
+            "type": "spike",
+            "change_ratio": 2.3125
+          },
+          {
+            "index": 24,
+            "value": 19.0,
+            "type": "spike",
+            "change_ratio": 0.6415094339622641
+          },
+          {
+            "index": 25,
+            "value": 9.0,
+            "type": "spike",
+            "change_ratio": 0.5263157894736842
+          },
+          {
+            "index": 26,
+            "value": 73.0,
+            "type": "spike",
+            "change_ratio": 7.111111111111111
+          },
+          {
+            "index": 29,
+            "value": 4.0,
+            "type": "spike",
+            "change_ratio": 0.9166666666666666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "U2",
+    "insights": [
+      {
+        "metric": "steps",
+        "result": {
+          "insight": "Physical activity (steps) is increasing over time.",
+          "confidence": 0.65,
+          "evidence": "Trend detected: increasing with strength 0.503. 9 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "sleep_hours",
+        "result": {
+          "insight": "Sleep duration remains stable.",
+          "confidence": 0.6,
+          "evidence": "Trend detected: stable with strength 0.002",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "screen_time_hours",
+        "result": {
+          "insight": "Screen usage remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.01. 12 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "deep_work_hours",
+        "result": {
+          "insight": "Focused work remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.006. 19 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "exercise_minutes",
+        "result": {
+          "insight": "Exercise activity is increasing over time.",
+          "confidence": 0.66,
+          "evidence": "Trend detected: increasing with strength 0.517. 16 anomaly point(s) detected.",
+          "abstain": false
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "metric": "steps",
+        "events": [
+          {
+            "index": 1,
+            "value": 4665.0,
+            "type": "spike",
+            "change_ratio": 0.5420184567052818
+          },
+          {
+            "index": 2,
+            "value": 10469.0,
+            "type": "spike",
+            "change_ratio": 1.2441586280814576
+          },
+          {
+            "index": 9,
+            "value": 4362.0,
+            "type": "spike",
+            "change_ratio": 0.623120787973043
+          },
+          {
+            "index": 10,
+            "value": 7652.0,
+            "type": "spike",
+            "change_ratio": 0.7542411737734984
+          },
+          {
+            "index": 12,
+            "value": 11596.0,
+            "type": "spike",
+            "change_ratio": 1.6288823396055316
+          },
+          {
+            "index": 13,
+            "value": 4116.0,
+            "type": "spike",
+            "change_ratio": 0.6450500172473267
+          },
+          {
+            "index": 14,
+            "value": 9826.0,
+            "type": "spike",
+            "change_ratio": 1.3872691933916423
+          },
+          {
+            "index": 18,
+            "value": 11474.0,
+            "type": "spike",
+            "change_ratio": 1.0835300526602505
+          },
+          {
+            "index": 21,
+            "value": 10940.0,
+            "type": "spike",
+            "change_ratio": 0.6389513108614232
+          }
+        ]
+      },
+      {
+        "metric": "screen_time_hours",
+        "events": [
+          {
+            "index": 1,
+            "value": 5.1,
+            "type": "spike",
+            "change_ratio": 1.0399999999999998
+          },
+          {
+            "index": 3,
+            "value": 6.5,
+            "type": "spike",
+            "change_ratio": 0.8055555555555555
+          },
+          {
+            "index": 8,
+            "value": 2.8,
+            "type": "spike",
+            "change_ratio": 0.6216216216216217
+          },
+          {
+            "index": 9,
+            "value": 8.0,
+            "type": "spike",
+            "change_ratio": 1.8571428571428574
+          },
+          {
+            "index": 10,
+            "value": 2.5,
+            "type": "spike",
+            "change_ratio": 0.6875
+          },
+          {
+            "index": 12,
+            "value": 6.1,
+            "type": "spike",
+            "change_ratio": 0.7941176470588235
+          },
+          {
+            "index": 14,
+            "value": 6.2,
+            "type": "spike",
+            "change_ratio": 0.823529411764706
+          },
+          {
+            "index": 19,
+            "value": 8.5,
+            "type": "spike",
+            "change_ratio": 1.1794871794871795
+          },
+          {
+            "index": 21,
+            "value": 4.1,
+            "type": "spike",
+            "change_ratio": 0.511904761904762
+          },
+          {
+            "index": 22,
+            "value": 6.7,
+            "type": "spike",
+            "change_ratio": 0.6341463414634149
+          },
+          {
+            "index": 25,
+            "value": 7.7,
+            "type": "spike",
+            "change_ratio": 0.5714285714285714
+          },
+          {
+            "index": 29,
+            "value": 3.4,
+            "type": "spike",
+            "change_ratio": 0.6179775280898876
+          }
+        ]
+      },
+      {
+        "metric": "deep_work_hours",
+        "events": [
+          {
+            "index": 1,
+            "value": 0.9,
+            "type": "spike",
+            "change_ratio": 0.6785714285714286
+          },
+          {
+            "index": 2,
+            "value": 2.2,
+            "type": "spike",
+            "change_ratio": 1.4444444444444446
+          },
+          {
+            "index": 5,
+            "value": 6.0,
+            "type": "spike",
+            "change_ratio": 7.571428571428572
+          },
+          {
+            "index": 6,
+            "value": 2.7,
+            "type": "spike",
+            "change_ratio": 0.5499999999999999
+          },
+          {
+            "index": 7,
+            "value": 1.2,
+            "type": "spike",
+            "change_ratio": 0.5555555555555556
+          },
+          {
+            "index": 8,
+            "value": 5.5,
+            "type": "spike",
+            "change_ratio": 3.5833333333333335
+          },
+          {
+            "index": 9,
+            "value": 1.6,
+            "type": "spike",
+            "change_ratio": 0.7090909090909091
+          },
+          {
+            "index": 10,
+            "value": 5.2,
+            "type": "spike",
+            "change_ratio": 2.25
+          },
+          {
+            "index": 14,
+            "value": 4.1,
+            "type": "spike",
+            "change_ratio": 0.5769230769230768
+          },
+          {
+            "index": 19,
+            "value": 5.4,
+            "type": "spike",
+            "change_ratio": 0.6875
+          },
+          {
+            "index": 20,
+            "value": 2.4,
+            "type": "spike",
+            "change_ratio": 0.5555555555555556
+          },
+          {
+            "index": 21,
+            "value": 5.5,
+            "type": "spike",
+            "change_ratio": 1.2916666666666667
+          },
+          {
+            "index": 22,
+            "value": 0.7,
+            "type": "spike",
+            "change_ratio": 0.8727272727272727
+          },
+          {
+            "index": 23,
+            "value": 3.9,
+            "type": "spike",
+            "change_ratio": 4.571428571428572
+          },
+          {
+            "index": 24,
+            "value": 1.0,
+            "type": "spike",
+            "change_ratio": 0.7435897435897436
+          },
+          {
+            "index": 25,
+            "value": 3.0,
+            "type": "spike",
+            "change_ratio": 2.0
+          },
+          {
+            "index": 26,
+            "value": 4.6,
+            "type": "spike",
+            "change_ratio": 0.5333333333333332
+          },
+          {
+            "index": 28,
+            "value": 0.7,
+            "type": "spike",
+            "change_ratio": 0.7083333333333334
+          },
+          {
+            "index": 29,
+            "value": 3.3,
+            "type": "spike",
+            "change_ratio": 3.714285714285714
+          }
+        ]
+      },
+      {
+        "metric": "exercise_minutes",
+        "events": [
+          {
+            "index": 2,
+            "value": 57.0,
+            "type": "spike",
+            "change_ratio": 2.8
+          },
+          {
+            "index": 3,
+            "value": 10.0,
+            "type": "spike",
+            "change_ratio": 0.8245614035087719
+          },
+          {
+            "index": 4,
+            "value": 54.0,
+            "type": "spike",
+            "change_ratio": 4.4
+          },
+          {
+            "index": 5,
+            "value": 87.0,
+            "type": "spike",
+            "change_ratio": 0.6111111111111112
+          },
+          {
+            "index": 6,
+            "value": 6.0,
+            "type": "spike",
+            "change_ratio": 0.9310344827586207
+          },
+          {
+            "index": 7,
+            "value": 23.0,
+            "type": "spike",
+            "change_ratio": 2.8333333333333335
+          },
+          {
+            "index": 8,
+            "value": 81.0,
+            "type": "spike",
+            "change_ratio": 2.5217391304347827
+          },
+          {
+            "index": 12,
+            "value": 10.0,
+            "type": "spike",
+            "change_ratio": 0.782608695652174
+          },
+          {
+            "index": 14,
+            "value": 65.0,
+            "type": "spike",
+            "change_ratio": 3.3333333333333335
+          },
+          {
+            "index": 16,
+            "value": 16.0,
+            "type": "spike",
+            "change_ratio": 0.7142857142857143
+          },
+          {
+            "index": 17,
+            "value": 45.0,
+            "type": "spike",
+            "change_ratio": 1.8125
+          },
+          {
+            "index": 19,
+            "value": 82.0,
+            "type": "spike",
+            "change_ratio": 1.1578947368421053
+          },
+          {
+            "index": 22,
+            "value": 35.0,
+            "type": "spike",
+            "change_ratio": 0.6111111111111112
+          },
+          {
+            "index": 24,
+            "value": 77.0,
+            "type": "spike",
+            "change_ratio": 0.9743589743589743
+          },
+          {
+            "index": 28,
+            "value": 4.0,
+            "type": "spike",
+            "change_ratio": 0.9506172839506173
+          },
+          {
+            "index": 29,
+            "value": 54.0,
+            "type": "spike",
+            "change_ratio": 12.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "U3",
+    "insights": [
+      {
+        "metric": "steps",
+        "result": {
+          "insight": "Physical activity (steps) is decreasing over time.",
+          "confidence": 0.65,
+          "evidence": "Trend detected: decreasing with strength 0.505. 7 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "sleep_hours",
+        "result": {
+          "insight": "Sleep duration remains stable.",
+          "confidence": 0.6,
+          "evidence": "Trend detected: stable with strength 0.006",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "screen_time_hours",
+        "result": {
+          "insight": "Screen usage remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.004. 12 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "deep_work_hours",
+        "result": {
+          "insight": "Focused work remains stable.",
+          "confidence": 0.41,
+          "evidence": "Trend detected: stable with strength 0.025. 13 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "exercise_minutes",
+        "result": {
+          "insight": "Exercise activity is increasing over time.",
+          "confidence": 0.65,
+          "evidence": "Trend detected: increasing with strength 0.503. 15 anomaly point(s) detected.",
+          "abstain": false
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "metric": "steps",
+        "events": [
+          {
+            "index": 1,
+            "value": 10271.0,
+            "type": "spike",
+            "change_ratio": 1.2460091843428822
+          },
+          {
+            "index": 13,
+            "value": 11275.0,
+            "type": "spike",
+            "change_ratio": 1.6275926357492425
+          },
+          {
+            "index": 16,
+            "value": 10925.0,
+            "type": "spike",
+            "change_ratio": 0.6550522648083623
+          },
+          {
+            "index": 20,
+            "value": 10450.0,
+            "type": "spike",
+            "change_ratio": 0.8294817927170869
+          },
+          {
+            "index": 23,
+            "value": 11035.0,
+            "type": "spike",
+            "change_ratio": 0.7148407148407149
+          },
+          {
+            "index": 27,
+            "value": 11900.0,
+            "type": "spike",
+            "change_ratio": 1.3246727876538387
+          },
+          {
+            "index": 28,
+            "value": 4514.0,
+            "type": "spike",
+            "change_ratio": 0.620672268907563
+          }
+        ]
+      },
+      {
+        "metric": "screen_time_hours",
+        "events": [
+          {
+            "index": 1,
+            "value": 6.1,
+            "type": "spike",
+            "change_ratio": 1.44
+          },
+          {
+            "index": 6,
+            "value": 6.0,
+            "type": "spike",
+            "change_ratio": 1.222222222222222
+          },
+          {
+            "index": 9,
+            "value": 8.9,
+            "type": "spike",
+            "change_ratio": 1.4722222222222223
+          },
+          {
+            "index": 10,
+            "value": 3.6,
+            "type": "spike",
+            "change_ratio": 0.5955056179775281
+          },
+          {
+            "index": 12,
+            "value": 8.6,
+            "type": "spike",
+            "change_ratio": 1.15
+          },
+          {
+            "index": 13,
+            "value": 3.3,
+            "type": "spike",
+            "change_ratio": 0.6162790697674418
+          },
+          {
+            "index": 14,
+            "value": 7.2,
+            "type": "spike",
+            "change_ratio": 1.1818181818181819
+          },
+          {
+            "index": 20,
+            "value": 5.5,
+            "type": "spike",
+            "change_ratio": 0.7187499999999999
+          },
+          {
+            "index": 21,
+            "value": 2.3,
+            "type": "spike",
+            "change_ratio": 0.5818181818181819
+          },
+          {
+            "index": 22,
+            "value": 6.3,
+            "type": "spike",
+            "change_ratio": 1.7391304347826089
+          },
+          {
+            "index": 26,
+            "value": 8.0,
+            "type": "spike",
+            "change_ratio": 0.8604651162790699
+          },
+          {
+            "index": 29,
+            "value": 4.1,
+            "type": "spike",
+            "change_ratio": 0.5185185185185183
+          }
+        ]
+      },
+      {
+        "metric": "deep_work_hours",
+        "events": [
+          {
+            "index": 1,
+            "value": 3.3,
+            "type": "spike",
+            "change_ratio": 1.9999999999999996
+          },
+          {
+            "index": 11,
+            "value": 1.0,
+            "type": "spike",
+            "change_ratio": 0.6666666666666666
+          },
+          {
+            "index": 12,
+            "value": 3.3,
+            "type": "spike",
+            "change_ratio": 2.3
+          },
+          {
+            "index": 13,
+            "value": 1.4,
+            "type": "spike",
+            "change_ratio": 0.5757575757575758
+          },
+          {
+            "index": 14,
+            "value": 5.6,
+            "type": "spike",
+            "change_ratio": 2.9999999999999996
+          },
+          {
+            "index": 15,
+            "value": 0.8,
+            "type": "spike",
+            "change_ratio": 0.8571428571428572
+          },
+          {
+            "index": 16,
+            "value": 2.7,
+            "type": "spike",
+            "change_ratio": 2.375
+          },
+          {
+            "index": 18,
+            "value": 1.2,
+            "type": "spike",
+            "change_ratio": 0.6842105263157894
+          },
+          {
+            "index": 19,
+            "value": 4.9,
+            "type": "spike",
+            "change_ratio": 3.0833333333333335
+          },
+          {
+            "index": 20,
+            "value": 1.3,
+            "type": "spike",
+            "change_ratio": 0.7346938775510204
+          },
+          {
+            "index": 21,
+            "value": 4.8,
+            "type": "spike",
+            "change_ratio": 2.692307692307692
+          },
+          {
+            "index": 22,
+            "value": 1.7,
+            "type": "spike",
+            "change_ratio": 0.6458333333333333
+          },
+          {
+            "index": 24,
+            "value": 3.8,
+            "type": "spike",
+            "change_ratio": 2.8
+          }
+        ]
+      },
+      {
+        "metric": "exercise_minutes",
+        "events": [
+          {
+            "index": 1,
+            "value": 81.0,
+            "type": "spike",
+            "change_ratio": 0.975609756097561
+          },
+          {
+            "index": 7,
+            "value": 11.0,
+            "type": "spike",
+            "change_ratio": 0.7659574468085106
+          },
+          {
+            "index": 8,
+            "value": 49.0,
+            "type": "spike",
+            "change_ratio": 3.4545454545454546
+          },
+          {
+            "index": 10,
+            "value": 5.0,
+            "type": "spike",
+            "change_ratio": 0.927536231884058
+          },
+          {
+            "index": 12,
+            "value": 50.0,
+            "type": "spike",
+            "change_ratio": 6.142857142857143
+          },
+          {
+            "index": 13,
+            "value": 17.0,
+            "type": "spike",
+            "change_ratio": 0.66
+          },
+          {
+            "index": 15,
+            "value": 30.0,
+            "type": "spike",
+            "change_ratio": 2.3333333333333335
+          },
+          {
+            "index": 16,
+            "value": 61.0,
+            "type": "spike",
+            "change_ratio": 1.0333333333333334
+          },
+          {
+            "index": 19,
+            "value": 44.0,
+            "type": "spike",
+            "change_ratio": 0.5714285714285714
+          },
+          {
+            "index": 21,
+            "value": 23.0,
+            "type": "spike",
+            "change_ratio": 0.6515151515151515
+          },
+          {
+            "index": 22,
+            "value": 86.0,
+            "type": "spike",
+            "change_ratio": 2.739130434782609
+          },
+          {
+            "index": 25,
+            "value": 22.0,
+            "type": "spike",
+            "change_ratio": 0.5217391304347826
+          },
+          {
+            "index": 26,
+            "value": 56.0,
+            "type": "spike",
+            "change_ratio": 1.5454545454545454
+          },
+          {
+            "index": 27,
+            "value": 24.0,
+            "type": "spike",
+            "change_ratio": 0.5714285714285714
+          },
+          {
+            "index": 28,
+            "value": 63.0,
+            "type": "spike",
+            "change_ratio": 1.625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "U4",
+    "insights": [
+      {
+        "metric": "steps",
+        "result": {
+          "insight": "Physical activity (steps) is increasing over time.",
+          "confidence": 0.66,
+          "evidence": "Trend detected: increasing with strength 0.514. 8 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "sleep_hours",
+        "result": {
+          "insight": "Sleep duration remains stable.",
+          "confidence": 0.6,
+          "evidence": "Trend detected: stable with strength 0.002",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "screen_time_hours",
+        "result": {
+          "insight": "Screen usage remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.001. 13 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "deep_work_hours",
+        "result": {
+          "insight": "Focused work remains stable.",
+          "confidence": 0.41,
+          "evidence": "Trend detected: stable with strength 0.019. 13 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "exercise_minutes",
+        "result": {
+          "insight": "Exercise activity remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.001. 20 anomaly point(s) detected.",
+          "abstain": false
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "metric": "steps",
+        "events": [
+          {
+            "index": 1,
+            "value": 4728.0,
+            "type": "spike",
+            "change_ratio": 0.6006419461103134
+          },
+          {
+            "index": 4,
+            "value": 6994.0,
+            "type": "spike",
+            "change_ratio": 0.5483728138144787
+          },
+          {
+            "index": 6,
+            "value": 11100.0,
+            "type": "spike",
+            "change_ratio": 1.4374176548089592
+          },
+          {
+            "index": 7,
+            "value": 5066.0,
+            "type": "spike",
+            "change_ratio": 0.5436036036036036
+          },
+          {
+            "index": 14,
+            "value": 9581.0,
+            "type": "spike",
+            "change_ratio": 0.6456544142906218
+          },
+          {
+            "index": 16,
+            "value": 4638.0,
+            "type": "spike",
+            "change_ratio": 0.526734693877551
+          },
+          {
+            "index": 18,
+            "value": 10741.0,
+            "type": "spike",
+            "change_ratio": 0.6872447376688658
+          },
+          {
+            "index": 19,
+            "value": 5345.0,
+            "type": "spike",
+            "change_ratio": 0.50237408062564
+          }
+        ]
+      },
+      {
+        "metric": "screen_time_hours",
+        "events": [
+          {
+            "index": 2,
+            "value": 8.6,
+            "type": "spike",
+            "change_ratio": 0.8695652173913044
+          },
+          {
+            "index": 3,
+            "value": 2.6,
+            "type": "spike",
+            "change_ratio": 0.6976744186046512
+          },
+          {
+            "index": 4,
+            "value": 7.7,
+            "type": "spike",
+            "change_ratio": 1.9615384615384612
+          },
+          {
+            "index": 8,
+            "value": 3.3,
+            "type": "spike",
+            "change_ratio": 0.6162790697674418
+          },
+          {
+            "index": 9,
+            "value": 6.8,
+            "type": "spike",
+            "change_ratio": 1.0606060606060606
+          },
+          {
+            "index": 10,
+            "value": 2.9,
+            "type": "spike",
+            "change_ratio": 0.5735294117647058
+          },
+          {
+            "index": 12,
+            "value": 6.5,
+            "type": "spike",
+            "change_ratio": 1.9545454545454544
+          },
+          {
+            "index": 14,
+            "value": 8.2,
+            "type": "spike",
+            "change_ratio": 0.6078431372549019
+          },
+          {
+            "index": 18,
+            "value": 6.7,
+            "type": "spike",
+            "change_ratio": 0.7631578947368423
+          },
+          {
+            "index": 22,
+            "value": 7.8,
+            "type": "spike",
+            "change_ratio": 1.0
+          },
+          {
+            "index": 23,
+            "value": 2.1,
+            "type": "spike",
+            "change_ratio": 0.7307692307692307
+          },
+          {
+            "index": 24,
+            "value": 8.9,
+            "type": "spike",
+            "change_ratio": 3.238095238095238
+          },
+          {
+            "index": 29,
+            "value": 7.3,
+            "type": "spike",
+            "change_ratio": 1.0277777777777777
+          }
+        ]
+      },
+      {
+        "metric": "deep_work_hours",
+        "events": [
+          {
+            "index": 5,
+            "value": 0.7,
+            "type": "spike",
+            "change_ratio": 0.8571428571428571
+          },
+          {
+            "index": 6,
+            "value": 3.2,
+            "type": "spike",
+            "change_ratio": 3.5714285714285716
+          },
+          {
+            "index": 12,
+            "value": 0.8,
+            "type": "spike",
+            "change_ratio": 0.6
+          },
+          {
+            "index": 13,
+            "value": 4.0,
+            "type": "spike",
+            "change_ratio": 4.0
+          },
+          {
+            "index": 15,
+            "value": 2.6,
+            "type": "spike",
+            "change_ratio": 0.5272727272727272
+          },
+          {
+            "index": 16,
+            "value": 5.8,
+            "type": "spike",
+            "change_ratio": 1.2307692307692306
+          },
+          {
+            "index": 21,
+            "value": 0.7,
+            "type": "spike",
+            "change_ratio": 0.7941176470588236
+          },
+          {
+            "index": 22,
+            "value": 6.0,
+            "type": "spike",
+            "change_ratio": 7.571428571428572
+          },
+          {
+            "index": 23,
+            "value": 2.4,
+            "type": "spike",
+            "change_ratio": 0.6
+          },
+          {
+            "index": 26,
+            "value": 2.7,
+            "type": "spike",
+            "change_ratio": 0.5882352941176472
+          },
+          {
+            "index": 27,
+            "value": 0.8,
+            "type": "spike",
+            "change_ratio": 0.7037037037037037
+          },
+          {
+            "index": 28,
+            "value": 2.9,
+            "type": "spike",
+            "change_ratio": 2.6249999999999996
+          },
+          {
+            "index": 29,
+            "value": 1.1,
+            "type": "spike",
+            "change_ratio": 0.6206896551724137
+          }
+        ]
+      },
+      {
+        "metric": "exercise_minutes",
+        "events": [
+          {
+            "index": 2,
+            "value": 69.0,
+            "type": "spike",
+            "change_ratio": 2.6315789473684212
+          },
+          {
+            "index": 4,
+            "value": 17.0,
+            "type": "spike",
+            "change_ratio": 0.782051282051282
+          },
+          {
+            "index": 5,
+            "value": 4.0,
+            "type": "spike",
+            "change_ratio": 0.7647058823529411
+          },
+          {
+            "index": 6,
+            "value": 12.0,
+            "type": "spike",
+            "change_ratio": 2.0
+          },
+          {
+            "index": 7,
+            "value": 64.0,
+            "type": "spike",
+            "change_ratio": 4.333333333333333
+          },
+          {
+            "index": 8,
+            "value": 4.0,
+            "type": "spike",
+            "change_ratio": 0.9375
+          },
+          {
+            "index": 9,
+            "value": 59.0,
+            "type": "spike",
+            "change_ratio": 13.75
+          },
+          {
+            "index": 12,
+            "value": 25.0,
+            "type": "spike",
+            "change_ratio": 0.7058823529411765
+          },
+          {
+            "index": 13,
+            "value": 69.0,
+            "type": "spike",
+            "change_ratio": 1.76
+          },
+          {
+            "index": 14,
+            "value": 29.0,
+            "type": "spike",
+            "change_ratio": 0.5797101449275363
+          },
+          {
+            "index": 15,
+            "value": 2.0,
+            "type": "spike",
+            "change_ratio": 0.9310344827586207
+          },
+          {
+            "index": 16,
+            "value": 29.0,
+            "type": "spike",
+            "change_ratio": 13.5
+          },
+          {
+            "index": 17,
+            "value": 11.0,
+            "type": "spike",
+            "change_ratio": 0.6206896551724138
+          },
+          {
+            "index": 18,
+            "value": 47.0,
+            "type": "spike",
+            "change_ratio": 3.272727272727273
+          },
+          {
+            "index": 19,
+            "value": 4.0,
+            "type": "spike",
+            "change_ratio": 0.9148936170212766
+          },
+          {
+            "index": 20,
+            "value": 82.0,
+            "type": "spike",
+            "change_ratio": 19.5
+          },
+          {
+            "index": 23,
+            "value": 32.0,
+            "type": "spike",
+            "change_ratio": 0.5428571428571428
+          },
+          {
+            "index": 26,
+            "value": 22.0,
+            "type": "spike",
+            "change_ratio": 0.5416666666666666
+          },
+          {
+            "index": 27,
+            "value": 3.0,
+            "type": "spike",
+            "change_ratio": 0.8636363636363636
+          },
+          {
+            "index": 28,
+            "value": 38.0,
+            "type": "spike",
+            "change_ratio": 11.666666666666666
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "U5",
+    "insights": [
+      {
+        "metric": "steps",
+        "result": {
+          "insight": "Physical activity (steps) is decreasing over time.",
+          "confidence": 0.65,
+          "evidence": "Trend detected: decreasing with strength 0.503. 8 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "sleep_hours",
+        "result": {
+          "insight": "Sleep duration remains stable.",
+          "confidence": 0.6,
+          "evidence": "Trend detected: stable with strength 0.001",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "screen_time_hours",
+        "result": {
+          "insight": "Screen usage remains stable.",
+          "confidence": 0.4,
+          "evidence": "Trend detected: stable with strength 0.002. 9 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "deep_work_hours",
+        "result": {
+          "insight": "Focused work remains stable.",
+          "confidence": 0.41,
+          "evidence": "Trend detected: stable with strength 0.015. 13 anomaly point(s) detected.",
+          "abstain": false
+        }
+      },
+      {
+        "metric": "exercise_minutes",
+        "result": {
+          "insight": "Exercise activity is increasing over time.",
+          "confidence": 0.66,
+          "evidence": "Trend detected: increasing with strength 0.511. 14 anomaly point(s) detected.",
+          "abstain": false
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "metric": "steps",
+        "events": [
+          {
+            "index": 1,
+            "value": 11891.0,
+            "type": "spike",
+            "change_ratio": 0.6724331926863573
+          },
+          {
+            "index": 4,
+            "value": 9950.0,
+            "type": "spike",
+            "change_ratio": 0.769203413940256
+          },
+          {
+            "index": 7,
+            "value": 10613.0,
+            "type": "spike",
+            "change_ratio": 1.6088987217305801
+          },
+          {
+            "index": 8,
+            "value": 5134.0,
+            "type": "spike",
+            "change_ratio": 0.516253651182512
+          },
+          {
+            "index": 10,
+            "value": 11211.0,
+            "type": "spike",
+            "change_ratio": 1.0749583564686285
+          },
+          {
+            "index": 18,
+            "value": 8379.0,
+            "type": "spike",
+            "change_ratio": 0.7106982441812985
+          },
+          {
+            "index": 20,
+            "value": 9888.0,
+            "type": "spike",
+            "change_ratio": 0.9407262021589794
+          },
+          {
+            "index": 25,
+            "value": 10391.0,
+            "type": "spike",
+            "change_ratio": 1.4312119794103884
+          }
+        ]
+      },
+      {
+        "metric": "screen_time_hours",
+        "events": [
+          {
+            "index": 2,
+            "value": 7.5,
+            "type": "spike",
+            "change_ratio": 0.7045454545454544
+          },
+          {
+            "index": 4,
+            "value": 2.9,
+            "type": "spike",
+            "change_ratio": 0.6375
+          },
+          {
+            "index": 5,
+            "value": 6.6,
+            "type": "spike",
+            "change_ratio": 1.2758620689655171
+          },
+          {
+            "index": 7,
+            "value": 2.7,
+            "type": "spike",
+            "change_ratio": 0.564516129032258
+          },
+          {
+            "index": 10,
+            "value": 8.6,
+            "type": "spike",
+            "change_ratio": 1.205128205128205
+          },
+          {
+            "index": 15,
+            "value": 8.9,
+            "type": "spike",
+            "change_ratio": 1.78125
+          },
+          {
+            "index": 16,
+            "value": 4.3,
+            "type": "spike",
+            "change_ratio": 0.5168539325842697
+          },
+          {
+            "index": 19,
+            "value": 8.9,
+            "type": "spike",
+            "change_ratio": 0.6481481481481481
+          },
+          {
+            "index": 29,
+            "value": 8.3,
+            "type": "spike",
+            "change_ratio": 0.7291666666666669
+          }
+        ]
+      },
+      {
+        "metric": "deep_work_hours",
+        "events": [
+          {
+            "index": 1,
+            "value": 3.8,
+            "type": "spike",
+            "change_ratio": 1.923076923076923
+          },
+          {
+            "index": 2,
+            "value": 0.5,
+            "type": "spike",
+            "change_ratio": 0.868421052631579
+          },
+          {
+            "index": 3,
+            "value": 3.4,
+            "type": "spike",
+            "change_ratio": 5.8
+          },
+          {
+            "index": 7,
+            "value": 0.6,
+            "type": "spike",
+            "change_ratio": 0.890909090909091
+          },
+          {
+            "index": 8,
+            "value": 5.2,
+            "type": "spike",
+            "change_ratio": 7.666666666666668
+          },
+          {
+            "index": 9,
+            "value": 0.6,
+            "type": "spike",
+            "change_ratio": 0.8846153846153847
+          },
+          {
+            "index": 10,
+            "value": 2.2,
+            "type": "spike",
+            "change_ratio": 2.666666666666667
+          },
+          {
+            "index": 12,
+            "value": 4.9,
+            "type": "spike",
+            "change_ratio": 2.266666666666667
+          },
+          {
+            "index": 15,
+            "value": 5.7,
+            "type": "spike",
+            "change_ratio": 0.5833333333333334
+          },
+          {
+            "index": 20,
+            "value": 1.1,
+            "type": "spike",
+            "change_ratio": 0.7317073170731707
+          },
+          {
+            "index": 21,
+            "value": 2.0,
+            "type": "spike",
+            "change_ratio": 0.818181818181818
+          },
+          {
+            "index": 22,
+            "value": 5.4,
+            "type": "spike",
+            "change_ratio": 1.7000000000000002
+          },
+          {
+            "index": 28,
+            "value": 5.9,
+            "type": "spike",
+            "change_ratio": 0.735294117647059
+          }
+        ]
+      },
+      {
+        "metric": "exercise_minutes",
+        "events": [
+          {
+            "index": 1,
+            "value": 25.0,
+            "type": "spike",
+            "change_ratio": 0.5283018867924528
+          },
+          {
+            "index": 2,
+            "value": 40.0,
+            "type": "spike",
+            "change_ratio": 0.6
+          },
+          {
+            "index": 3,
+            "value": 61.0,
+            "type": "spike",
+            "change_ratio": 0.525
+          },
+          {
+            "index": 6,
+            "value": 78.0,
+            "type": "spike",
+            "change_ratio": 0.7727272727272727
+          },
+          {
+            "index": 8,
+            "value": 7.0,
+            "type": "spike",
+            "change_ratio": 0.9014084507042254
+          },
+          {
+            "index": 9,
+            "value": 36.0,
+            "type": "spike",
+            "change_ratio": 4.142857142857143
+          },
+          {
+            "index": 13,
+            "value": 43.0,
+            "type": "spike",
+            "change_ratio": 0.9545454545454546
+          },
+          {
+            "index": 15,
+            "value": 54.0,
+            "type": "spike",
+            "change_ratio": 0.5428571428571428
+          },
+          {
+            "index": 20,
+            "value": 8.0,
+            "type": "spike",
+            "change_ratio": 0.8947368421052632
+          },
+          {
+            "index": 21,
+            "value": 86.0,
+            "type": "spike",
+            "change_ratio": 9.75
+          },
+          {
+            "index": 22,
+            "value": 35.0,
+            "type": "spike",
+            "change_ratio": 0.5930232558139535
+          },
+          {
+            "index": 24,
+            "value": 78.0,
+            "type": "spike",
+            "change_ratio": 0.8571428571428571
+          },
+          {
+            "index": 25,
+            "value": 16.0,
+            "type": "spike",
+            "change_ratio": 0.7948717948717948
+          },
+          {
+            "index": 26,
+            "value": 80.0,
+            "type": "spike",
+            "change_ratio": 4.0
+          }
+        ]
+      }
+    ]
+  }
+]
